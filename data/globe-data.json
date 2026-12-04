@@ -1,11 +1,11 @@
 {
   "period": "all time",
-  "updated": "2026-12-03",
-  "total_visitors": 3785,
+  "updated": "2026-12-04",
+  "total_visitors": 3789,
   "locations": [
     {
       "country": "US",
-      "count": 2874
+      "count": 2875
     },
     {
       "country": "IN",
@@ -25,7 +25,7 @@
     },
     {
       "country": "GB",
-      "count": 69
+      "count": 70
     },
     {
       "country": "CH",
@@ -72,15 +72,15 @@
       "count": 11
     },
     {
+      "country": "TR",
+      "count": 9
+    },
+    {
       "country": "IT",
       "count": 8
     },
     {
       "country": "SE",
-      "count": 8
-    },
-    {
-      "country": "TR",
       "count": 8
     },
     {
@@ -128,6 +128,10 @@
       "count": 3
     },
     {
+      "country": "(unknown)",
+      "count": 2
+    },
+    {
       "country": "AR",
       "count": 2
     },
@@ -154,10 +158,6 @@
     {
       "country": "PL",
       "count": 2
-    },
-    {
-      "country": "(unknown)",
-      "count": 1
     },
     {
       "country": "AL",
