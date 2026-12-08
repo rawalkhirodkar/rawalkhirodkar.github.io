@@ -1,11 +1,11 @@
 {
   "period": "all time",
-  "updated": "2026-12-06",
-  "total_visitors": 3801,
+  "updated": "2026-12-08",
+  "total_visitors": 3804,
   "locations": [
     {
       "country": "US",
-      "count": 2884
+      "count": 2889
     },
     {
       "country": "IN",
@@ -37,7 +37,7 @@
     },
     {
       "country": "IL",
-      "count": 33
+      "count": 34
     },
     {
       "country": "SG",
@@ -160,6 +160,10 @@
       "count": 2
     },
     {
+      "country": "VE",
+      "count": 2
+    },
+    {
       "country": "AL",
       "count": 1
     },
@@ -229,10 +233,6 @@
     },
     {
       "country": "UA",
-      "count": 1
-    },
-    {
-      "country": "VE",
       "count": 1
     },
     {
