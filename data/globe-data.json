@@ -1,15 +1,15 @@
 {
   "period": "all time",
-  "updated": "2026-12-11",
-  "total_visitors": 3812,
+  "updated": "2026-12-12",
+  "total_visitors": 3814,
   "locations": [
     {
       "country": "US",
-      "count": 2898
+      "count": 2899
     },
     {
       "country": "IN",
-      "count": 406
+      "count": 407
     },
     {
       "country": "KR",
