@@ -1,11 +1,11 @@
 {
   "period": "all time",
-  "updated": "2026-12-16",
-  "total_visitors": 3823,
+  "updated": "2026-12-17",
+  "total_visitors": 3829,
   "locations": [
     {
       "country": "US",
-      "count": 2902
+      "count": 2905
     },
     {
       "country": "IN",
@@ -13,7 +13,7 @@
     },
     {
       "country": "KR",
-      "count": 153
+      "count": 156
     },
     {
       "country": "DE",
