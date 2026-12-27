@@ -1,7 +1,7 @@
 {
   "period": "all time",
-  "updated": "2026-12-26",
-  "total_visitors": 3866,
+  "updated": "2026-12-27",
+  "total_visitors": 3867,
   "locations": [
     {
       "country": "US",
@@ -73,7 +73,7 @@
     },
     {
       "country": "TR",
-      "count": 9
+      "count": 10
     },
     {
       "country": "IT",
